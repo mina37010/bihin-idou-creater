@@ -1,0 +1,25 @@
+#buttons {
+    margin-bottom: 10px;
+}
+
+.button-container {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.copy-button {
+    margin-left: 10px;
+}
+
+#loadingText {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#csvContent {
+    border: 1px solid #ccc;
+    padding: 10px;
+    max-width: 600px;
+}
